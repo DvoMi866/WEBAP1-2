@@ -9,6 +9,19 @@
         $(document).ready(function()
         {
             // TODO: #load: load cars.txt, split the text at ';' and add one <option> per brand
+                let cars = [];
+                $("#load").click(function(){
+                    $.get("cars.txt", function(data){
+                        cars= data.split(";");
+                        console.log(cars);
+                    });
+                    /* cars.forEach(element => {
+                        $("#brands").append("<option>"+element+"</option>");
+                    }); */
+                    $.each(cars, function(index, value){
+                        $("#brands").append($("<option>", {value: value, text: value}));
+                    });
+                });
         });
     </script>
 </head>

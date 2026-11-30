@@ -8,7 +8,18 @@
     <script>
         $(document).ready(function()
         {
-            // TODO: load the corresponding text file when a link is clicked
+            $("#welcome").click(function(e) {
+                e.preventDefault();
+                $("#output").load("welcome.txt");
+            });
+            $("#news").click(function(e) {
+                e.preventDefault();
+                $("#output").load("news.txt");
+            });
+            $("#about").click(function(e) {
+                e.preventDefault();
+                $("#output").load("about.txt");
+            });
         });
     </script>
 </head>

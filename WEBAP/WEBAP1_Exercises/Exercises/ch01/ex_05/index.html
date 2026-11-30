@@ -23,7 +23,7 @@
                 $("#output").append("<li>E-mail: " + $("#email").val() + "</li>");
                 $("#output").append("<li>Class: " + $("#class").val() + "</li>");
                 $("#output").append("<li>Language: " + $('input[name="language"]:checked').val() + "</li>");
-                $("#output").append("<li>Newsletter: " + ($("#newsletter").is(":checked") ? "Yes" : "No") + "</li>");
+                $("#output").append("<li>Newsletter: " + ($("#newsletter").prop("checked") ? "Yes" : "No") + "</li>");
                 $("#output").append("<li>Remarks: " + $("#remarks").val() + "</li>");
             });
             // TODO: enable/disable #summary depending on the name field (event input)
