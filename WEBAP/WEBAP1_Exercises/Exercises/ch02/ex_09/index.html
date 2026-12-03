@@ -8,8 +8,15 @@
         $(document).ready(function()
         {
             // TODO 1: #button fills the list #brands with the brands of brands.html
+            $("#button").click(function () {
+                $("#brands").load("brands.html");
+            });
             // TODO 2: when a brand is selected (event change), #cars shows the cars of this brand
             //         (cars.html)
+            $("#brands").change(function(){
+                let brand = $(this).val().toLowerCase();
+                $("#cars").load("cars.html ."+ brand);
+            });
         });
     </script>
 </head>

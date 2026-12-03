@@ -9,6 +9,11 @@
         $(document).ready(function()
         {
             // TODO: click on a link in #nav: do not follow the link, load its href into #website
+            $("#nav a").click(function(e) {
+                e.preventDefault();
+                console.log($(this).attr("href"));
+                $("#website").load($(this).attr("href"));
+            });
         });
     </script>
 </head>

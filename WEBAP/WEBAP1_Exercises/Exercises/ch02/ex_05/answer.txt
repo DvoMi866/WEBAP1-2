@@ -1,1 +1,2 @@
 TODO: Why can't the LPEM website be loaded?
+LPEM cannot be loaded through $("#website").load(...) because it is a cross-origin external website. Browsers enforce cross-origin restrictions and most websites may also reject loading or embedding.
