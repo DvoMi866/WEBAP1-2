@@ -9,6 +9,10 @@
         $(document).ready(function()
         {
             // TODO: #load: load getNumbers.php into #output
+            $("#load").click(function(e){
+                e.preventDefault();
+                $("#output").load("getNumbers.php");
+            });
         });
     </script>
 </head>

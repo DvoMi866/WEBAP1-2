@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>A2 – Task 3</title>
+    <link rel="stylesheet" href="../../../assets/exercise.css">
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+    <script>
+        $(document).ready(function()
+        {
+            // TODO: #load: load getNumbers.php into #output
+            $("#load").click(function(e){
+                e.preventDefault();
+                $("#output").load("getNumbers.php?till="+encodeURIComponent($("#input").val()));
+            });
+        });
+    </script>
+</head>
+<body>
+    <a href="#" id="load">Load numbers</a>
+    <ul id="output"></ul>
+    <input id="input" type="number" name="till"></input>
+</body>
+</html>
